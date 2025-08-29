@@ -1,0 +1,207 @@
+/* Reset + Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Light theme default */
+body {
+  transition: background 0.6s ease, color 0.6s ease;
+}
+
+/* Dark Theme */
+body.dark-theme {
+  background: #111;
+  color: #ddd;
+}
+body.dark-theme nav {
+  background: #222;
+}
+body.dark-theme .btn {
+  background: #444;
+  color: #fff;
+}
+body.dark-theme .btn.ghost {
+  border: 2px solid #ddd;
+  color: #ddd;
+}
+body.dark-theme .glass {
+  background: rgba(255,255,255,0.05);
+  color: #ddd;
+}
+body.dark-theme #toTop {
+  background: #444;
+  color: #fff;
+}
+body.theme-anim {
+  animation: glowEffect 0.6s ease;
+}
+@keyframes glowEffect {
+  0% { filter: brightness(1) blur(0px); }
+  50% { filter: brightness(1.4) blur(2px); }
+  100% { filter: brightness(1) blur(0px); }
+}
+
+/* Navigation */
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  z-index: 10;
+  border-bottom: 1px solid #ddd;
+}
+.nav a {
+  color: #555;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.nav a:hover,
+.nav a.active {
+  color: #222;
+}
+.brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #222;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #eaeaea;
+}
+.hero-content {
+  max-width: 50%;
+}
+.hero h1 {
+  font-size: 2.5rem;
+}
+.hero-img img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease;
+}
+.hero-img img:hover {
+  transform: scale(1.05);
+}
+.accent-text { color: #444; }
+.typing { margin: 10px 0; font-size: 1.2rem; color: #666; }
+.cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.2rem;
+  background: #333;
+  margin-left: 3px;
+  animation: blink 0.8s infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+/* Sections */
+.section {
+  padding: 4rem 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  border-radius: 12px;
+}
+.glass {
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: #d40000;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn.ghost {
+  background: transparent;
+  border: 2px solid #d40000;
+  color: #d40000;
+}
+.btn:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+}
+
+/* Timeline */
+#timeline ul { list-style: none; }
+#timeline li {
+  margin: 10px 0;
+  padding-left: 15px;
+  border-left: 3px solid #333;
+}
+
+/* Contact */
+form input, form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+form button { margin-top: 10px; }
+.socials a {
+  color: #333;
+  font-size: 1.5rem;
+  margin: 10px;
+  transition: 0.3s;
+}
+.socials a:hover { color: #555; }
+
+/* Scroll To Top */
+#toTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #d40000;
+  color: #fff;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  display: none;
+}
+#toTop:hover {
+  background: #fff;
+  color: #d40000;
+  transform: scale(1.1);
+}
